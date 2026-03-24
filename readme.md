@@ -1,4 +1,4 @@
-###### 1\. Difference between var, let, and const
+###### 1. Difference between var, let, and const
 
 * var is function-scoped and allows redeclaration, 
 * while let and const are block-scoped; let allows reassignment but const does not.
