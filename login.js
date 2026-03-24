@@ -1,8 +1,9 @@
+//  form select
 const loginForm = document.getElementById('loginForm');
 const message = document.getElementById('message');
 
 loginForm.addEventListener('submit', function(e){
-    e.preventDefault();
+    e.preventDefault(); // page reload বন্ধ
 
     const username = document.getElementById('username').value.trim();
     const password = document.getElementById('password').value.trim();

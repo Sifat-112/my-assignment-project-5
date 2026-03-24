@@ -1,13 +1,10 @@
- const loader = document.getElementById("loader");
+const loader = document.getElementById("loader");
 const cardContainer = document.getElementById("all-issues");
 const searchInput = document.getElementById("searchInput");
-
 const allTab = document.getElementById("all-tab");
 const openTab = document.getElementById("open-tab");
 const closedTab = document.getElementById("closed-tab");
-
 const issueCount = document.getElementById("issue-count");
-
 let issuesData = []; // store all issues
 let activeTab = "all"; // default
 
@@ -74,7 +71,6 @@ const labelsHTML = issue.labels.map(label => {
         <p class="text-xs font-medium text-gray-500">${issue.description || ""}</p>
         <div class="flex gap-3 flex-wrap items-center"> ${labelsHTML}
           
-
         </div>
         <hr>
         <div class="text-sm font-medium text-gray-500">
